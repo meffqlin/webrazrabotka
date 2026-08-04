@@ -1,0 +1,16 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body, html {
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+    background-color: #ffffff;
+}
+
+#app {
+    background-image: url('/src/assets/images/circles-bg.png');
+    background-repeat: repeat-y;
+    background-size: cover;
+    background-position: top center;
+    min-height: 100vh;
+}

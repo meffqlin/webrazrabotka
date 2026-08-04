@@ -1,0 +1,9 @@
+:root {
+    --color-brand-red: #b80c14;      /* Тот самый глубокий красный */
+    --color-brand-hover: #d6131c;    /* Яркий красный при наведении */
+    --color-bg-dark: #a10a10;        /* Фоновый градиентный красный */
+    --color-white: #ffffff;
+    --color-text-light: #ffffff;
+    --color-text-muted: rgba(255, 255, 255, 0.85);
+    --font-main: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
